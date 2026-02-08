@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.ViewExpensesController">
+   <children>
+      <Label layoutX="-1.0" layoutY="-4.0" prefHeight="33.0" prefWidth="610.0" style="-fx-background-color: maroon;" text=" View Expenses" textFill="WHITE">
+         <font>
+            <Font name="System Italic" size="18.0" />
+         </font>
+      </Label>
+      <TableView fx:id="expenseTable" layoutX="10.0" layoutY="44.0" prefHeight="200.0" prefWidth="590.0">
+        <columns>
+          <TableColumn fx:id="idColumn" prefWidth="55.0" text="id" />
+          <TableColumn fx:id="dateColumn" prefWidth="90.0" text="Date" />
+            <TableColumn fx:id="categoryColumn" prefWidth="109.0" text="Category" />
+            <TableColumn fx:id="amountColumn" prefWidth="93.0" text="Amount" />
+            <TableColumn fx:id="quantityColumn" prefWidth="95.0" text="Quantity" />
+            <TableColumn fx:id="descriptionColumn" prefWidth="147.0" text="Description" />
+        </columns>
+      </TableView>
+      <Button fx:id="CalulateTotalButton" layoutX="14.0" layoutY="262.0" mnemonicParsing="false" onAction="#calculateTotal" style="-fx-background-color: maroon; -fx-background-radius: 30;" text="Calculate Total" textFill="WHITE" />
+      <Button fx:id="GoBackButton" layoutX="21.0" layoutY="314.0" mnemonicParsing="false" onAction="#goBack" style="-fx-background-color: maroon; -fx-background-radius: 30;" text="Go back" textFill="WHITE" />
+      <TextField fx:id="TotalTextField" layoutX="140.0" layoutY="262.0" prefHeight="31.0" prefWidth="282.0" />
+   </children>
+</AnchorPane>
